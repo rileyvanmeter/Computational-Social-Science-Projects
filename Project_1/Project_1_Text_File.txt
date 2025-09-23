@@ -1,0 +1,12 @@
+conda activate CSS
+git clone https://github.com/rileyvanmeter/Computational-Social-Science-Projects.git
+cd Computational-Social-Science-Projects
+mkdir Project_1
+cd Project_1
+touch Project_1_Text_File.txt
+vim Project_1_Text_File.txt
+git status
+git add *
+git commit -m "Added project 1 folder and project 1 txt file"
+git push
+
